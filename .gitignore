@@ -1,0 +1,15 @@
+# Data is large and fully reproducible from the scripts in src/
+data/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/
